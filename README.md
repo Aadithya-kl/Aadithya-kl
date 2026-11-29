@@ -53,3 +53,9 @@ Coding agents write a growing share of the code we merge. [Grok-map](https://git
 I contribute fixes and tests to other projects. My merged pull requests are [listed here](https://github.com/search?q=author%3AAadithya-kl+is%3Apr+is%3Amerged+-user%3AAadithya-kl&type=pullrequests).
 
 **Languages and tools:** Python, C++/CUDA, TypeScript · FastAPI, PostgreSQL, Redis, Docker · PyTorch, LangGraph, MCP
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aadithya-kl/Aadithya-kl/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aadithya-kl/Aadithya-kl/output/github-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Aadithya-kl/Aadithya-kl/output/github-snake-dark.svg" />
+</picture>

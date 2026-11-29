@@ -39,7 +39,7 @@
 
 <p align="center">
   <a href="https://pypi.org/project/grokmap/"><img src="https://img.shields.io/pypi/v/grokmap?label=PyPI&color=blue"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=aadithya-kl.grokmap"><img src="https://img.shields.io/visual-studio-marketplace/v/aadithya-kl.grokmap?label=VS%20Code&logo=visualstudiocode&color=0098FF"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=aadithya-kl.grokmap"><img src="https://vsmarketplacebadges.dev/version-short/aadithya-kl.grokmap.svg?label=VS%20Code&color=0098FF"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Aadithya-kl/grokmap"><img src="https://img.shields.io/badge/MCP_Registry-grokmap-6e56cf"></a>
   <a href="https://github.com/Aadithya-kl/grokmap/stargazers"><img src="https://img.shields.io/github/stars/Aadithya-kl/grokmap?style=social"></a>
 </p>

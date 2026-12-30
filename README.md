@@ -7,6 +7,14 @@ B.Tech Computer Science & Data Science at Sai University (2027).
 
 ---
 
+## [FrameShift](https://github.com/Aadithya-kl/Frameshift) · Scheduling local LLMs between GPU frames
+
+Can a local language model share a GPU with a game without making the game stutter? FrameShift watches GPU queue counters on Windows and runs small groups of transformer layers between frames. The foreground app needs no changes.
+
+I compared eight policies across 1,008 valid trials on one RTX 3050 laptop. Under changing load with a frame cap, deadline scheduling cut missed frames from **26.7% to 3.7%** at similar inference throughput. When the renderer kept the GPU busy, no policy beat a tuned static throttle.
+
+[Scheduling code](https://github.com/Aadithya-kl/Frameshift/blob/main/src/core/policy.cpp) · [Benchmarks](https://github.com/Aadithya-kl/Frameshift/tree/main/benchmarks)
+
 ## Grok-map: find the AI-written code nobody on your team understands
 
 <a href="https://github.com/Aadithya-kl/grokmap">
@@ -48,9 +56,18 @@ Coding agents write a growing share of the code we merge. [Grok-map](https://git
 - AI/ML Intern, Altrosyn Technologies: LLM and MCP tool integration
 - ML Intern, Cognifyz Technologies
 
+## Affiliations
+
+- NVIDIA 6G Developer Program · Member
+
 ## Open source
 
-I contribute fixes and tests to other projects. My merged pull requests are [listed here](https://github.com/search?q=author%3AAadithya-kl+is%3Apr+is%3Amerged+-user%3AAadithya-kl&type=pullrequests).
+- [sharkdp/fd #2244](https://github.com/sharkdp/fd/pull/2244) · Used directory entry metadata to avoid redundant `stat` calls in the `--size` filter.
+- [tinygo-org/tinygo #6623](https://github.com/tinygo-org/tinygo/pull/6623) · Fixed an I²C pin naming conflict on the Adafruit ESP32 Feather V2.
+- [microsoft/PyRIT #3890](https://github.com/microsoft/PyRIT/pull/3890) · Kept Unicode surrogate pairs intact when truncating text previews.
+- [local-llm-net/mullama #55](https://github.com/local-llm-net/mullama/pull/55) · Added structured JSON logging to the local inference server.
+
+[All merged contributions](https://github.com/search?q=author%3AAadithya-kl+is%3Apr+is%3Amerged+-user%3AAadithya-kl&type=pullrequests).
 
 **Languages and tools:** Python, C++/CUDA, TypeScript · FastAPI, PostgreSQL, Redis, Docker · PyTorch, LangGraph, MCP
 
